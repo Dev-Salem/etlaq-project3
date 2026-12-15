@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    "public/**",
+    ".output/**",
+    ".tanstack/**",
+    "node_modules/**",
+    ".agents/**"
+  ]
+}

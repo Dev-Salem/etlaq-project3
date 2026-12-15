@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 3,
+  "version": 1,
+  "framework": "vite-react",
+  "template": {
+    "id": "vite-web",
+    "version": "0.0.1",
+    "framework": "vite-react"
+  },
+  "projectMarker": {
+    "path": ".etlaq/project.json",
+    "schemaVersion": 1,
+    "template": "vite-web"
+  },
+  "commands": {
+    "dev": "bun run dev",
+    "build": "bun run build",
+    "typecheck": "bun run typecheck"
+  },
+  "routing": {
+    "kind": "tanstack-router",
+    "routesDirectory": "src/routes",
+    "automaticDiscovery": true
+  },
+  "documentation": [
+    {
+      "path": "AGENTS.md",
+      "when": "startup",
+      "purpose": "Shared app working rules"
+    },
+    {
+      "path": "etlaq.md",
+      "when": "startup",
+      "purpose": "App architecture, design decisions and unfinished work"
+    },
+    {
+      "path": "src/routes/README.md",
+      "when": "route_changes",
+      "purpose": "TanStack route naming and Etlaq root-layout boundaries"
+    }
+  ],
+  "entryPaths": [
+    "index.html",
+    "src/main.tsx",
+    "src/router.tsx",
+    "src/routeTree.gen.ts",
+    "src/routes/__root.tsx",
+    "src/routes/index.tsx"
+  ],
+  "cssPaths": [
+    "src/styles.css"
+  ],
+  "tokenPaths": [
+    "src/styles.css"
+  ],
+  "packagePath": "package.json",
+  "importAliases": {
+    "@/*": "./src/*"
+  },
+  "components": [
+    {
+      "importPath": "@/components/ui/accordion",
+      "exports": [
+        "Accordion",
+        "AccordionContent",
+        "AccordionItem",
+        "AccordionTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/alert-dialog",
+      "exports": [
+        "AlertDialog",
+        "AlertDialogAction",
+        "AlertDialogCancel",
+        "AlertDialogContent",
+        "AlertDialogDescription",
+        "AlertDialogFooter",
+        "AlertDialogHeader",
+        "AlertDialogMedia",
+        "AlertDialogOverlay",
+        "AlertDialogPortal",
+        "AlertDialogTitle",
+        "AlertDialogTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/alert",
+      "exports": [
+        "Alert",
+        "AlertAction",
+        "AlertDescription",
+        "AlertTitle"
+      ],
+      "variantExports": [],
+      "variants": {
+        "variant": [
+          "default",
+          "destructive"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/aspect-ratio",
+      "exports": [
+        "AspectRatio"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/avatar",
+      "exports": [
+        "Avatar",
+        "AvatarBadge",
+        "AvatarFallback",
+        "AvatarGroup",
+        "AvatarGroupCount",
+        "AvatarImage"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/badge",
+      "exports": [
+        "Badge",
+        "badgeVariants"
+      ],
+      "variantExports": [
+        "badgeVariants"
+      ],
+      "variants": {
+        "variant": [
+          "default",
+          "destructive",
+          "ghost",
+          "link",
+          "outline",
+          "secondary"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/breadcrumb",
+      "exports": [
+        "Breadcrumb",
+        "BreadcrumbEllipsis",
+        "BreadcrumbItem",
+        "BreadcrumbLink",
+        "BreadcrumbList",
+        "BreadcrumbPage",
+        "BreadcrumbSeparator"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/button-group",
+      "exports": [
+        "ButtonGroup",
+        "ButtonGroupSeparator",
+        "ButtonGroupText",
+        "buttonGroupVariants"
+      ],
+      "variantExports": [
+        "buttonGroupVariants"
+      ],
+      "variants": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/button",
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "variantExports": [
+        "buttonVariants"
+      ],
+      "variants": {
+        "size": [
+          "default",
+          "icon",
+          "icon-lg",
+          "icon-sm",
+          "icon-xs",
+          "lg",
+          "sm",
+          "xs"
+        ],
+        "variant": [
+          "default",
+          "destructive",
+          "ghost",
+          "link",
+          "outline",
+          "secondary"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/calendar",
+      "exports": [
+        "Calendar",
+        "CalendarDayButton"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/card",
+      "exports": [
+        "Card",
+        "CardAction",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/carousel",
+      "exports": [
+        "Carousel",
+        "CarouselApi",
+        "CarouselContent",
+        "CarouselItem",
+        "CarouselNext",
+        "CarouselPrevious",
+        "useCarousel"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/chart",
+      "exports": [
+        "ChartConfig",
+        "ChartContainer",
+        "ChartLegend",
+        "ChartLegendContent",
+        "ChartStyle",
+        "ChartTooltip",
+        "ChartTooltipContent"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/checkbox",
+      "exports": [
+        "Checkbox"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/collapsible",
+      "exports": [
+        "Collapsible",
+        "CollapsibleContent",
+        "CollapsibleTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/command",
+      "exports": [
+        "Command",
+        "CommandDialog",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandInput",
+        "CommandItem",
+        "CommandList",
+        "CommandSeparator",
+        "CommandShortcut"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/context-menu",
+      "exports": [
+        "ContextMenu",
+        "ContextMenuCheckboxItem",
+        "ContextMenuContent",
+        "ContextMenuGroup",
+        "ContextMenuItem",
+        "ContextMenuLabel",
+        "ContextMenuPortal",
+        "ContextMenuRadioGroup",
+        "ContextMenuRadioItem",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut",
+        "ContextMenuSub",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/date-picker",
+      "exports": [
+        "DatePicker"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/dialog",
+      "exports": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/drawer",
+      "exports": [
+        "Drawer",
+        "DrawerClose",
+        "DrawerContent",
+        "DrawerDescription",
+        "DrawerFooter",
+        "DrawerHeader",
+        "DrawerOverlay",
+        "DrawerPortal",
+        "DrawerTitle",
+        "DrawerTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/dropdown-menu",
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuItem",
+        "DropdownMenuLabel",
+        "DropdownMenuPortal",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubContent",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/empty-state",
+      "exports": [
+        "EmptyState"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/field",
+      "exports": [
+        "Field",
+        "FieldContent",
+        "FieldDescription",
+        "FieldError",
+        "FieldGroup",
+        "FieldLabel",
+        "FieldLegend",
+        "FieldSeparator",
+        "FieldSet",
+        "FieldTitle"
+      ],
+      "variantExports": [],
+      "variants": {
+        "orientation": [
+          "horizontal",
+          "responsive",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/form",
+      "exports": [
+        "Form",
+        "FormControl",
+        "FormDescription",
+        "FormField",
+        "FormItem",
+        "FormLabel",
+        "FormMessage",
+        "useFormField"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/hover-card",
+      "exports": [
+        "HoverCard",
+        "HoverCardContent",
+        "HoverCardTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/input-group",
+      "exports": [
+        "InputGroup",
+        "InputGroupAddon",
+        "InputGroupButton",
+        "InputGroupInput",
+        "InputGroupText",
+        "InputGroupTextarea"
+      ],
+      "variantExports": [],
+      "variants": {
+        "align": [
+          "block-end",
+          "block-start",
+          "inline-end",
+          "inline-start"
+        ],
+        "size": [
+          "icon-sm",
+          "icon-xs",
+          "sm",
+          "xs"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/input-otp",
+      "exports": [
+        "InputOTP",
+        "InputOTPGroup",
+        "InputOTPSeparator",
+        "InputOTPSlot"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/input",
+      "exports": [
+        "Input"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/label",
+      "exports": [
+        "Label"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/menubar",
+      "exports": [
+        "Menubar",
+        "MenubarCheckboxItem",
+        "MenubarContent",
+        "MenubarGroup",
+        "MenubarItem",
+        "MenubarLabel",
+        "MenubarMenu",
+        "MenubarPortal",
+        "MenubarRadioGroup",
+        "MenubarRadioItem",
+        "MenubarSeparator",
+        "MenubarShortcut",
+        "MenubarSub",
+        "MenubarSubContent",
+        "MenubarSubTrigger",
+        "MenubarTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/navigation-menu",
+      "exports": [
+        "NavigationMenu",
+        "NavigationMenuContent",
+        "NavigationMenuIndicator",
+        "NavigationMenuItem",
+        "NavigationMenuLink",
+        "NavigationMenuList",
+        "NavigationMenuTrigger",
+        "NavigationMenuViewport",
+        "navigationMenuTriggerStyle"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/pagination",
+      "exports": [
+        "Pagination",
+        "PaginationContent",
+        "PaginationEllipsis",
+        "PaginationItem",
+        "PaginationLink",
+        "PaginationNext",
+        "PaginationPrevious"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/popover",
+      "exports": [
+        "Popover",
+        "PopoverAnchor",
+        "PopoverContent",
+        "PopoverDescription",
+        "PopoverHeader",
+        "PopoverTitle",
+        "PopoverTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/progress",
+      "exports": [
+        "Progress"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/radio-group",
+      "exports": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/resizable",
+      "exports": [
+        "ResizableHandle",
+        "ResizablePanel",
+        "ResizablePanelGroup"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/scroll-area",
+      "exports": [
+        "ScrollArea",
+        "ScrollBar"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/select",
+      "exports": [
+        "Select",
+        "SelectContent",
+        "SelectGroup",
+        "SelectItem",
+        "SelectLabel",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectSeparator",
+        "SelectTrigger",
+        "SelectValue"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/separator",
+      "exports": [
+        "Separator"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/sheet",
+      "exports": [
+        "Sheet",
+        "SheetClose",
+        "SheetContent",
+        "SheetDescription",
+        "SheetFooter",
+        "SheetHeader",
+        "SheetTitle",
+        "SheetTrigger"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/sidebar",
+      "exports": [
+        "Sidebar",
+        "SidebarContent",
+        "SidebarFooter",
+        "SidebarGroup",
+        "SidebarGroupAction",
+        "SidebarGroupContent",
+        "SidebarGroupLabel",
+        "SidebarHeader",
+        "SidebarInput",
+        "SidebarInset",
+        "SidebarMenu",
+        "SidebarMenuAction",
+        "SidebarMenuBadge",
+        "SidebarMenuButton",
+        "SidebarMenuItem",
+        "SidebarMenuSkeleton",
+        "SidebarMenuSub",
+        "SidebarMenuSubButton",
+        "SidebarMenuSubItem",
+        "SidebarProvider",
+        "SidebarRail",
+        "SidebarSeparator",
+        "SidebarTrigger",
+        "useSidebar"
+      ],
+      "variantExports": [],
+      "variants": {
+        "size": [
+          "default",
+          "lg",
+          "sm"
+        ],
+        "variant": [
+          "default",
+          "outline"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/skeleton",
+      "exports": [
+        "Skeleton"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/slider",
+      "exports": [
+        "Slider"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/sonner",
+      "exports": [
+        "Toaster"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/spinner",
+      "exports": [
+        "Spinner"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/switch",
+      "exports": [
+        "Switch"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/table",
+      "exports": [
+        "Table",
+        "TableBody",
+        "TableCaption",
+        "TableCell",
+        "TableFooter",
+        "TableHead",
+        "TableHeader",
+        "TableRow"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/tabs",
+      "exports": [
+        "Tabs",
+        "TabsContent",
+        "TabsList",
+        "TabsTrigger",
+        "tabsListVariants"
+      ],
+      "variantExports": [
+        "tabsListVariants"
+      ],
+      "variants": {
+        "variant": [
+          "default",
+          "line"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/textarea",
+      "exports": [
+        "Textarea"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/toggle-group",
+      "exports": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "variantExports": []
+    },
+    {
+      "importPath": "@/components/ui/toggle",
+      "exports": [
+        "Toggle",
+        "toggleVariants"
+      ],
+      "variantExports": [
+        "toggleVariants"
+      ],
+      "variants": {
+        "size": [
+          "default",
+          "lg",
+          "sm"
+        ],
+        "variant": [
+          "default",
+          "outline"
+        ]
+      }
+    },
+    {
+      "importPath": "@/components/ui/tooltip",
+      "exports": [
+        "Tooltip",
+        "TooltipContent",
+        "TooltipProvider",
+        "TooltipTrigger"
+      ],
+      "variantExports": []
+    }
+  ],
+  "ownership": {
+    "precedence": [
+      "runtimeOwned",
+      "productOwned",
+      "extendable",
+      "generated"
+    ],
+    "generated": [],
+    "extendable": [
+      "src/components/ui/**"
+    ],
+    "productOwned": [
+      "etlaq.md",
+      "index.html",
+      "public/favicon.ico",
+      "public/favicon.svg",
+      "src/styles.css",
+      "src/routes/**",
+      "src/components/product/**",
+      "src/context/**",
+      "src/data/**"
+    ],
+    "runtimeOwned": [
+      ".etlaq/project.json",
+      "etlaq-template.json",
+      "src/main.tsx",
+      "src/routeTree.gen.ts",
+      "src/instrumentation-client.ts",
+      "src/components/etlaq-edit-bridge.tsx",
+      "src/lib/edit-bridge-loader.ts",
+      "scripts/etlaq-source-metadata.cjs",
+      "scripts/etlaq-preview-gate.ts",
+      "vite.config.ts"
+    ]
+  },
+  "capabilities": {
+    "backend": false,
+    "rtl": true,
+    "reducedMotion": true,
+    "safeAreas": false,
+    "densityProfiles": false
+  },
+  "environment": {
+    "clientPrefix": "VITE_",
+    "requiredCapabilities": []
+  },
+  "designContract": {
+    "identityFile": "src/styles.css",
+    "foundationFile": "src/styles.css",
+    "tokenRegistration": "@theme inline",
+    "requiredTokens": [
+      "background",
+      "foreground",
+      "card",
+      "card-foreground",
+      "popover",
+      "popover-foreground",
+      "primary",
+      "primary-foreground",
+      "secondary",
+      "secondary-foreground",
+      "muted",
+      "muted-foreground",
+      "accent",
+      "accent-foreground",
+      "destructive",
+      "border",
+      "input",
+      "ring",
+      "radius",
+      "font-body",
+      "font-display"
+    ],
+    "optionalTokens": [
+      "animate-accordion-down",
+      "animate-accordion-up",
+      "color-accent",
+      "color-accent-foreground",
+      "color-background",
+      "color-border",
+      "color-card",
+      "color-card-foreground",
+      "color-destructive",
+      "color-foreground",
+      "color-input",
+      "color-muted",
+      "color-muted-foreground",
+      "color-popover",
+      "color-popover-foreground",
+      "color-primary",
+      "color-primary-foreground",
+      "color-ring",
+      "color-secondary",
+      "color-secondary-foreground",
+      "color-sidebar",
+      "color-sidebar-accent",
+      "color-sidebar-accent-foreground",
+      "color-sidebar-border",
+      "color-sidebar-foreground",
+      "color-sidebar-primary",
+      "color-sidebar-primary-foreground",
+      "color-sidebar-ring",
+      "control-height",
+      "control-height-lg",
+      "elevation-overlay",
+      "elevation-raised",
+      "etlaq-starter-identity",
+      "font-heading",
+      "font-heading-family",
+      "font-sans",
+      "radius-lg",
+      "radius-md",
+      "radius-sm",
+      "radius-xl",
+      "sidebar",
+      "sidebar-accent",
+      "sidebar-accent-foreground",
+      "sidebar-border",
+      "sidebar-foreground",
+      "sidebar-primary",
+      "sidebar-primary-foreground",
+      "sidebar-ring"
+    ],
+    "foundationTokens": [],
+    "validationProfile": "etlaq-theme-v1",
+    "identityDeclaration": {
+      "required": [
+        "productConcept",
+        "typography",
+        "palette",
+        "materials",
+        "composition",
+        "primaryMotion"
+      ],
+      "rejectGenericDirections": true
+    },
+    "domainTokens": {
+      "minimum": 2,
+      "requireThemeRegistration": true,
+      "requireRenderedUse": true,
+      "examples": [
+        "felt",
+        "ivory",
+        "presence-active",
+        "schedule-band"
+      ]
+    },
+    "componentPolicy": {
+      "customizeSharedVariants": true,
+      "productComponentDirectory": "src/components/product"
+    },
+    "documentIdentity": {
+      "metadataFile": "index.html",
+      "requiredAttributes": [
+        "lang",
+        "dir"
+      ],
+      "requiredMetadata": [
+        "title",
+        "description"
+      ],
+      "faviconPaths": [
+        "public/favicon.ico",
+        "public/favicon.svg"
+      ]
+    }
+  },
+  "protectedPaths": [
+    ".etlaq/project.json",
+    "etlaq-template.json",
+    "src/components/etlaq-edit-bridge.tsx",
+    "src/lib/edit-bridge-loader.ts",
+    "src/routeTree.gen.ts",
+    "scripts/etlaq-source-metadata.cjs",
+    "scripts/etlaq-preview-gate.ts",
+    "vite.config.ts",
+    "src/routes/README.md"
+  ],
+  "contentHash": "sha256:bada2d6f4b54679ae008934da3d465b75817dccdc740e572f49c2a6610932798"
+}
